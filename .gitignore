@@ -1,0 +1,29 @@
+# Dipendenze
+node_modules/
+
+# Build
+dist/
+dist-frontend/
+*.tsbuildinfo
+
+# Variabili d'ambiente (password, chiavi)
+.env
+.env.*
+!.env.example
+
+# Log
+*.log
+
+# Cache e report dei test
+.eslintcache
+coverage/
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.vs/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
